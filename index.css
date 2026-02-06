@@ -1,0 +1,17 @@
+body {
+  font-family: Arial;
+  padding: 10px;
+}
+
+nav button {
+  margin: 3px;
+}
+
+.hide {
+  display: none;
+}
+
+input, textarea {
+  width: 200px;
+  margin: 5px 0;
+}

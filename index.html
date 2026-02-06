@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Online Courses</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <nav>
+    <button onclick="showSection('home')">Home</button>
+    <button onclick="showSection('courses')">Courses</button>
+    <button onclick="showSection('signup')">Signup</button>
+    <button onclick="showSection('login')">Login</button>
+    <button onclick="showSection('about')">About</button>
+    <button onclick="showSection('contact')">Contact</button>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome</h2>
+    <p>Welcome to our Online Courses Website</p>
+  </section>
+
+  <section id="courses" class="hide">
+    <h2>Courses</h2>
+    <ul id="courseList"></ul>
+  </section>
+
+  <section id="signup" class="hide">
+    <h2>Signup</h2>
+    <input id="name" placeholder="Name"><br>
+    <input id="email" placeholder="Email"><br>
+    <input id="password" type="password" placeholder="Password"><br>
+    <button onclick="signup()">Signup</button>
+    <p id="signupMsg"></p>
+  </section>
+
+  <section id="login" class="hide">
+    <h2>Login</h2>
+    <input id="loginEmail" placeholder="Email"><br>
+    <input id="loginPassword" type="password" placeholder="Password"><br>
+    <button onclick="login()">Login</button>
+    <p id="loginMsg"></p>
+  </section>
+
+  <section id="about" class="hide">
+    <h2>About</h2>
+    <p>This project provides simple online courses for beginners.</p>
+  </section>
+
+  <section id="contact" class="hide">
+    <h2>Contact</h2>
+    <input id="contactName" placeholder="Name"><br>
+    <textarea id="message" placeholder="Message"></textarea><br>
+    <button onclick="sendMessage()">Send</button>
+    <p id="contactMsg"></p>
+  </section>
+
+  <script src="index.js"></script>
+</body>
+</html>
